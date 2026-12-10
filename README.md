@@ -1,6 +1,6 @@
 # Alterra Highlands — A quieter kind of luxury
 
-A fictional highland hospitality website with a regional map, adapted by Zyberlane. Inspired by Gireesh Kumar Reddy.
+A fictional highland hospitality concept project with a regional map, adapted by Zyberlane. Inspired by Gireesh Kumar Reddy.
 
 **Live demo:** https://alterra-highlands-website-zyberlane.vercel.app
 
